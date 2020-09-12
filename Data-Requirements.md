@@ -1,0 +1,1 @@
+In order for the code to run you must have a data folder in the directory above the project. This folder should contain a folder for every class (CN, AD, sMCI, pMCI) and a csv file containing the clinical data.
