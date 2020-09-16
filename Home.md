@@ -1,1 +1,22 @@
-Welcome to the camull_net wiki!
+# Welcome to the camull_net wiki!
+
+## Training
+
+The following repo contains the code for a neural network that can classify between two tasks. Alzheimer's Disease vs Normal Cohort (AD vs CN) and static mild cognitive impairment vs progressive mild cognitive impairment (sMCI vs pMCI). 
+
+The code as it stands cannot classify any subjects with any labels. The model must be first trained on the AD vs CN task by running the train_model.py. After this is done weights will be generated and you will be able to classify subjects with having Alzheimer's or not having Alzheimer's. 
+
+In order to classify between sMCI vs pMCI you must perform transfer learning by uncommenting the lines underneath in the main() function.
+
+## Requirements
+
+This codebase is built upon other open source machine learning and data science libraries. You have to install these in order for the code to work. It is recommended that you install anaconda to simplify dependency management.
+
+Once you have anaconda install all you need to do is run:
+```
+$ conda env create -f environment.yml
+```
+This will install all the relevant libraries for you.
+
+## Data
+The neural network doesn't train on nothing. It needs data samples for subjects in each class. A data sample in this code is 3D MRI scan and a 1D array of clinical values. Clinical values are basically the cognitive assessment scores, demographic and genetic information. All of these things are not included in the code but instructions for obtaining it have been added to a seperate page in the wiki.
