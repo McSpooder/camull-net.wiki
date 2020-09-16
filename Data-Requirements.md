@@ -11,3 +11,8 @@ The CSV file contains all the clinical information that is fed in to the neural 
 The label column is redundant and doesn't need to be filled in as the code obtains the labels from the folder name.
 
 Each data sample that is fed into the model is a 3D array of floating point numbers containing the intensities of the MRI voxels and a 1D array of numbers representing the clinical features. 
+
+## sMCI vs pMCI
+Bare in mind that static cognitive impairment and progressive mild cognitive impairment is a subjective marker. You could say a subject with mild cognitive impairment that converts within 5 years to Alzheimer's disease has a progressive kind. For this project a subject who converted within three years of the diagnosis is considered to have progressive mild cognitive impairment. This is not provided in the ADNI dateset and you have to calculate this yourself.
+
+ADNI provides a table containing every subject that has ever been scrutinised in their study with information on how they changed through time. This is also known as longitudinal subject data. It is from this table that you can figure out if a subject has static or progressive MCI.
