@@ -1,10 +1,13 @@
 # Welcome to the camull_net wiki!
 
+## Environment
+This code is based on Pytorch and so you will need to have a linux distribution installed for this to work. However, on newer windows systems you can install WSL 2.0, along with the necessary nvidia driver as a work around.
+
 ## Training
 
-The following repo contains the code for a neural network that can classify between two tasks. Alzheimer's Disease vs Normal Cohort (AD vs CN) and static mild cognitive impairment vs progressive mild cognitive impairment (sMCI vs pMCI). 
+The following repo contains the code for a neural network that can classify between two tasks. Alzheimer's Disease vs Normal Cohort (AD vs NC) and static mild cognitive impairment vs progressive mild cognitive impairment (sMCI vs pMCI). 
 
-The code as it stands cannot classify any subjects with any labels. The model must be first trained on the AD vs CN task by running the train_model.py. After this is done weights will be generated and you will be able to classify subjects with having Alzheimer's or not having Alzheimer's. 
+The model must be first trained on the AD vs CN task by running the train_model.py. After this is done weights will be generated and you will be able to classify subjects with having Alzheimer's or not having Alzheimer's. 
 
 In order to classify between sMCI vs pMCI you must perform transfer learning by uncommenting the lines underneath in the main() function.
 
