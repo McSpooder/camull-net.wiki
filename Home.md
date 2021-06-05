@@ -1,7 +1,7 @@
 # Welcome to the camull_net wiki!
 
 ## Environment
-This code is based on Pytorch and so you will need to have a linux distribution installed for this to work. However, on newer windows systems you can install WSL 2.0, along with the necessary nvidia driver as a work around.
+This code is based on Pytorch and so you will need to have a linux distribution installed for this to work. However, on newer windows systems you can install WSL 2.0, along with the necessary nvidia [driver](https://developer.nvidia.com/cuda/wsl/download) as a work around.
 
 ## Training
 
