@@ -2,7 +2,7 @@
 
 ![](https://i.gyazo.com/bcb489b7ef40edd119a717cb034e5e29.png)
 
-In order for the code to run you must have a 'data' folder in the directory above the project. This folder should contain a folder for every class (CN, AD, sMCI, pMCI) and a csv file containing the clinical data. You can download my pre-processed dataset from this ![link](https://drive.google.com/file/d/1QhupPIg9UWU7MkoU9JQnqj5tbf4_fdTF/view?usp=sharing) to make the project work.
+In order for the code to run you must have a 'data' folder in the directory above the project. This folder should contain a folder for every class (CN, AD, sMCI, pMCI) and a csv file containing the clinical data. You can download my pre-processed dataset from this [link](https://drive.google.com/file/d/1QhupPIg9UWU7MkoU9JQnqj5tbf4_fdTF/view?usp=sharing) to make the project work.
 
 ## CSV File
 The CSV file contains all the clinical information that is fed in to the neural network model. This includes: cognitive assessment scores, demographic information and genetic APOe4 gene data. All the values are normalised to be between 0 and 1. Here is a screenshot of how your data should look:
