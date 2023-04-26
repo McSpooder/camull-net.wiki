@@ -8,7 +8,7 @@ Folds relates to K-Fold cross validation testing. This is when you train a model
 The default for k folds for this system is 5. That means after the model has been fully trained by going through the batches and epochs it will repeat the process 4 more times by choosing a different train test split.
 
 # Epochs
-Epochs is a time step where the model has seen every single data instance. You want the model to see every single data instance more than once. 
+Epochs is a time step where the model has seen every single data instance. You want the model to see every single data instance more than once. That is why the default number of epochs is not one but rather 40. The best number is not set in stone and is a good place for experimentation.
 
 # Batches
 Batches are what split up an epoch. Batches are groups of data instances that are loaded on to the GPU for the forward and backwards passes. We need batches because it is impossible to load all the training data on the GPU at once.
