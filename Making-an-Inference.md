@@ -1,0 +1,3 @@
+An inference can be made by a model that has been already trained on the task. If you don't want to train the model yourself you can download my weights from here: [weights](https://drive.google.com/drive/folders/1lXsZymYNzyt185fBtLR2ZdEsLct4igHQ?usp=share_link) The weights folder must be placed in a directory up from Camull-net. 
+
+Once the weights have been placed you can choose option 3 from the Camull command line interface to perform inference. When prompted for the location of the patients info you can provide the one in the inference-sample folder.
