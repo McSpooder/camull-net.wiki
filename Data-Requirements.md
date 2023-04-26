@@ -16,3 +16,6 @@ Each data sample that is fed into the model is a 3D array of floating point numb
 Bare in mind that static cognitive impairment and progressive mild cognitive impairment is a subjective marker. You could say a subject with mild cognitive impairment that converts within 5 years to Alzheimer's disease has a progressive kind. For this project a subject who converted within three years of the diagnosis is considered to have progressive mild cognitive impairment. This is not provided in the ADNI dateset and you have to calculate this yourself.
 
 ADNI provides a table containing every subject that has ever been scrutinised in their study with information on how they changed through time. This is also known as longitudinal subject data. It is from this table that you can figure out if a subject has static or progressive MCI.
+
+# Model Weights
+Once you train a model you can choose to evaluate it from the command line interface. Upon evaluating its weights will be saved in a folder called weights and its UUID and performance metrics will be added as a record in an SQLite database. This database is created automatically on evaluation if it doesn't already exists.
